@@ -1,0 +1,196 @@
+{
+  "format": 1,
+  "restore": {
+    "D:\\Projects\\DotnetStrykerOnBlazor\\DotnetStrykerOnBlazor\\DotnetStrykerOnBlazor.Tests\\DotnetStrykerOnBlazor.Tests.csproj": {}
+  },
+  "projects": {
+    "D:\\Projects\\DotnetStrykerOnBlazor\\DotnetStrykerOnBlazor\\DotnetStrykerOnBlazor.Tests\\DotnetStrykerOnBlazor.Tests.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "D:\\Projects\\DotnetStrykerOnBlazor\\DotnetStrykerOnBlazor\\DotnetStrykerOnBlazor.Tests\\DotnetStrykerOnBlazor.Tests.csproj",
+        "projectName": "DotnetStrykerOnBlazor.Tests",
+        "projectPath": "D:\\Projects\\DotnetStrykerOnBlazor\\DotnetStrykerOnBlazor\\DotnetStrykerOnBlazor.Tests\\DotnetStrykerOnBlazor.Tests.csproj",
+        "packagesPath": "C:\\Users\\andy.camacho\\.nuget\\packages\\",
+        "outputPath": "D:\\Projects\\DotnetStrykerOnBlazor\\DotnetStrykerOnBlazor\\DotnetStrykerOnBlazor.Tests\\obj\\",
+        "projectStyle": "PackageReference",
+        "fallbackFolders": [
+          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+        ],
+        "configFilePaths": [
+          "C:\\Users\\andy.camacho\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net9.0"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "C:\\Program Files\\dotnet\\library-packs": {},
+          "C:\\source\\ssi\\ssi-sprbrk-design\\src\\Blazored.Modal\\obj\\Debug": {},
+          "C:\\source\\ssi\\ssi-sprbrk-design\\src\\Sprbrk.Design.Components\\bin\\Debug": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net9.0": {
+            "targetAlias": "net9.0",
+            "projectReferences": {
+              "D:\\Projects\\DotnetStrykerOnBlazor\\DotnetStrykerOnBlazor\\DotnetStrykerOnBlazor\\DotnetStrykerOnBlazor.csproj": {
+                "projectPath": "D:\\Projects\\DotnetStrykerOnBlazor\\DotnetStrykerOnBlazor\\DotnetStrykerOnBlazor\\DotnetStrykerOnBlazor.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.300"
+      },
+      "frameworks": {
+        "net9.0": {
+          "targetAlias": "net9.0",
+          "dependencies": {
+            "Microsoft.NET.Test.Sdk": {
+              "target": "Package",
+              "version": "[17.12.0, )"
+            },
+            "xunit.runner.visualstudio": {
+              "target": "Package",
+              "version": "[3.1.5, )"
+            },
+            "xunit.v3": {
+              "target": "Package",
+              "version": "[3.2.2, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.313/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "D:\\Projects\\DotnetStrykerOnBlazor\\DotnetStrykerOnBlazor\\DotnetStrykerOnBlazor\\DotnetStrykerOnBlazor.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "D:\\Projects\\DotnetStrykerOnBlazor\\DotnetStrykerOnBlazor\\DotnetStrykerOnBlazor\\DotnetStrykerOnBlazor.csproj",
+        "projectName": "DotnetStrykerOnBlazor",
+        "projectPath": "D:\\Projects\\DotnetStrykerOnBlazor\\DotnetStrykerOnBlazor\\DotnetStrykerOnBlazor\\DotnetStrykerOnBlazor.csproj",
+        "packagesPath": "C:\\Users\\andy.camacho\\.nuget\\packages\\",
+        "outputPath": "D:\\Projects\\DotnetStrykerOnBlazor\\DotnetStrykerOnBlazor\\DotnetStrykerOnBlazor\\obj\\",
+        "projectStyle": "PackageReference",
+        "fallbackFolders": [
+          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+        ],
+        "configFilePaths": [
+          "C:\\Users\\andy.camacho\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net9.0"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "C:\\Program Files\\dotnet\\library-packs": {},
+          "C:\\source\\ssi\\ssi-sprbrk-design\\src\\Blazored.Modal\\obj\\Debug": {},
+          "C:\\source\\ssi\\ssi-sprbrk-design\\src\\Sprbrk.Design.Components\\bin\\Debug": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net9.0": {
+            "targetAlias": "net9.0",
+            "projectReferences": {}
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.300"
+      },
+      "frameworks": {
+        "net9.0": {
+          "targetAlias": "net9.0",
+          "dependencies": {
+            "Microsoft.AspNetCore.Components.WebAssembly": {
+              "target": "Package",
+              "version": "[9.0.15, )"
+            },
+            "Microsoft.AspNetCore.Components.WebAssembly.DevServer": {
+              "suppressParent": "All",
+              "target": "Package",
+              "version": "[9.0.15, )"
+            },
+            "Microsoft.NET.ILLink.Tasks": {
+              "suppressParent": "All",
+              "target": "Package",
+              "version": "[9.0.15, )",
+              "autoReferenced": true
+            },
+            "Microsoft.NET.Sdk.WebAssembly.Pack": {
+              "suppressParent": "All",
+              "target": "Package",
+              "version": "[9.0.15, )",
+              "autoReferenced": true
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "downloadDependencies": [
+            {
+              "name": "Microsoft.NETCore.App.Runtime.Mono.browser-wasm",
+              "version": "[9.0.15, 9.0.15]"
+            }
+          ],
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.313/PortableRuntimeIdentifierGraph.json"
+        }
+      },
+      "runtimes": {
+        "browser-wasm": {
+          "#import": []
+        }
+      }
+    }
+  }
+}

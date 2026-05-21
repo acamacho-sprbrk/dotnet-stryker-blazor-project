@@ -1,0 +1,39 @@
+@page "/calculator"
+
+<PageTitle>Calculator</PageTitle>
+
+<h1>Calculator</h1>
+
+<div class="calculator mx-auto mt-3" style="max-width: 280px;">
+    <div class="display bg-dark text-white text-end p-3 mb-2 rounded">
+        <div class="text-secondary small" style="min-height: 1.25rem;">@ViewModel.Expression</div>
+        <div class="fs-3 fw-bold">@ViewModel.DisplayValue</div>
+    </div>
+
+    <div class="d-grid gap-1" style="grid-template-columns: repeat(4, 1fr); display: grid;">
+        <button class="btn btn-warning fw-bold" @onclick="ViewModel.PressClear">C</button>
+        <button class="btn btn-secondary" @onclick="ViewModel.PressNegate">+/-</button>
+        <button class="btn btn-secondary" @onclick="ViewModel.PressDecimalPoint">.</button>
+        <button class="btn btn-success" @onclick='() => ViewModel.PressOperator("/")'>/</button>
+
+        <button class="btn btn-light" @onclick='() => ViewModel.PressDigit("7")'>7</button>
+        <button class="btn btn-light" @onclick='() => ViewModel.PressDigit("8")'>8</button>
+        <button class="btn btn-light" @onclick='() => ViewModel.PressDigit("9")'>9</button>
+        <button class="btn btn-success" @onclick='() => ViewModel.PressOperator("*")'>*</button>
+
+        <button class="btn btn-light" @onclick='() => ViewModel.PressDigit("4")'>4</button>
+        <button class="btn btn-light" @onclick='() => ViewModel.PressDigit("5")'>5</button>
+        <button class="btn btn-light" @onclick='() => ViewModel.PressDigit("6")'>6</button>
+        <button class="btn btn-success" @onclick='() => ViewModel.PressOperator("-")'>-</button>
+
+        <button class="btn btn-light" @onclick='() => ViewModel.PressDigit("1")'>1</button>
+        <button class="btn btn-light" @onclick='() => ViewModel.PressDigit("2")'>2</button>
+        <button class="btn btn-light" @onclick='() => ViewModel.PressDigit("3")'>3</button>
+        <button class="btn btn-success" @onclick='() => ViewModel.PressOperator("+")'>+</button>
+
+        <button class="btn btn-light" style="grid-column: span 2;" @onclick='() => ViewModel.PressDigit("0")'>0</button>
+        <button class="btn btn-light" @onclick="ViewModel.PressDecimalPoint">.</button>
+        <button class="btn btn-primary" @onclick="ViewModel.PressEquals">=</button>
+    </div>
+</div>
+

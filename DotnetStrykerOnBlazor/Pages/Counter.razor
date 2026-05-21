@@ -1,0 +1,10 @@
+﻿@page "/counter"
+
+<PageTitle>Counter</PageTitle>
+
+<h1>Counter</h1>
+
+<p role="status">Current count: @ViewModel.Count</p>
+
+<button class="btn btn-primary" @onclick="ViewModel.Increment">Click me</button>
+<button class="btn btn-secondary ms-2" @onclick="ViewModel.Reset">Reset</button>

@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="DotnetStrykerOnBlazor/DotnetStrykerOnBlazor.csproj" />
+  <Project Path="DotnetStrykerOnBlazor.Tests/DotnetStrykerOnBlazor.Tests.csproj" />
+</Solution>
